@@ -55,6 +55,8 @@ clean:
 	-@$(RM_RECURSIVE) *.err.*
 	-@$(RM_RECURSIVE) *asciidoc*
 	-@$(RM_RECURSIVE) docker*.*
+	-@$(RM_RECURSIVE) diag-plantuml-md5-*.png
+	-@$(RM_RECURSIVE) stem-*.png
 
 
 # Update the bundle to the latest MN gems
@@ -87,22 +89,22 @@ build-docker:
 build-asciidoctor-bundle:
 	bundle install
 	$(CP) .$(SEP)publication-info$(SEP)docinfo-*.* .
-	bundle exec asciidoctor     --warnings --verbose --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-pdfa.html $(MAIN_PDFA_ADOC) > asciidoctor-html-bundle-pdfa.log 2>&1
-	bundle exec asciidoctor-pdf --warnings --verbose --theme .$(SEP)publication-info$(SEP)pdfa-theme.yml --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-pdfa.pdf  $(MAIN_PDFA_ADOC) > asciidoctor-pdf-bundle-pdfa.log 2>&1
+	bundle exec asciidoctor     --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-pdfa.html $(MAIN_PDFA_ADOC) > asciidoctor-html-bundle-pdfa.log 2>&1
+	bundle exec asciidoctor-pdf --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --theme .$(SEP)publication-info$(SEP)pdfa-theme.yml --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-pdfa.pdf  $(MAIN_PDFA_ADOC) > asciidoctor-pdf-bundle-pdfa.log 2>&1
 	$(RM) .$(SEP)docinfo-*.*
-	bundle exec asciidoctor     --warnings --verbose --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-iso.html  $(MAIN_ISO_ADOC)  > asciidoctor-html-bundle-iso.log 2>&1
-	bundle exec asciidoctor-pdf --warnings --verbose --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-iso.pdf   $(MAIN_ISO_ADOC)  > asciidoctor-pdf-bundle-iso.log 2>&1
+	bundle exec asciidoctor     --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-iso.html  $(MAIN_ISO_ADOC)  > asciidoctor-html-bundle-iso.log 2>&1
+	bundle exec asciidoctor-pdf --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-bundle-iso.pdf   $(MAIN_ISO_ADOC)  > asciidoctor-pdf-bundle-iso.log 2>&1
 
 
 # Build using AsciiDoctor (for debugging only!). VERY FAST but doesn't support many MN features.
 .PHONY: build-asciidoctor
 build-asciidoctor:
 	$(CP) .$(SEP)publication-info$(SEP)docinfo-*.* .
-	asciidoctor     --warnings --verbose --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-pdfa.html $(MAIN_PDFA_ADOC) > asciidoctor-html-pdfa.log 2>&1
-	asciidoctor-pdf --warnings --verbose --theme .$(SEP)publication-info$(SEP)pdfa-theme.yml --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-pdfa.pdf  $(MAIN_PDFA_ADOC) > asciidoctor-pdf-pdfa.log 2>&1
+	asciidoctor     --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-pdfa.html $(MAIN_PDFA_ADOC) > asciidoctor-html-pdfa.log 2>&1
+	asciidoctor-pdf --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --theme .$(SEP)publication-info$(SEP)pdfa-theme.yml --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-pdfa.pdf  $(MAIN_PDFA_ADOC) > asciidoctor-pdf-pdfa.log 2>&1
 	$(RM) .$(SEP)docinfo-*.*
-	asciidoctor     --warnings --verbose --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-iso.html  $(MAIN_ISO_ADOC)  > asciidoctor-html-iso.log 2>&1
-	asciidoctor-pdf --warnings --verbose --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-iso.pdf   $(MAIN_ISO_ADOC)  > asciidoctor-pdf-iso.log 2>&1
+	asciidoctor     --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-iso.html  $(MAIN_ISO_ADOC)  > asciidoctor-html-iso.log 2>&1
+	asciidoctor-pdf --trace --warnings --verbose --require asciidoctor-diagram --require asciidoctor-mathematical --require .$(SEP)publication-info$(SEP)mn-override.rb --out-file asciidoctor-iso.pdf   $(MAIN_ISO_ADOC)  > asciidoctor-pdf-iso.log 2>&1
 
 
 # Build using AsciiDoctor Docker (for debugging only!). FAST-ish but still doesn't support all MN features.
@@ -110,9 +112,9 @@ build-asciidoctor:
 build-asciidoctor-docker:
 	docker pull asciidoctor/docker-asciidoctor
 	$(CP) .$(SEP)publication-info$(SEP)docinfo-*.* .
-	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor     --warnings --verbose --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-pdfa.html $(MAIN_PDFA_ADOC) > docker-adoc-pdfa-html.log 2>&1"
-	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor-pdf --warnings --verbose --theme ./publication-info/pdfa-theme.yml --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-pdfa.pdf  $(MAIN_PDFA_ADOC) > docker-adoc-pdfa-pdf.log 2>&1"
+	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor     --trace --warnings --verbose --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-pdfa.html $(MAIN_PDFA_ADOC) > docker-adoc-pdfa-html.log 2>&1"
+	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor-pdf --trace --warnings --verbose --theme ./publication-info/pdfa-theme.yml --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-pdfa.pdf  $(MAIN_PDFA_ADOC) > docker-adoc-pdfa-pdf.log 2>&1"
 	$(RM) .$(SEP)docinfo-*.*
-	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor     --warnings --verbose --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-iso.html  $(MAIN_ISO_ADOC)  > docker-adoc-iso-html.log 2>&1"
-	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor-pdf --warnings --verbose --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-iso.pdf   $(MAIN_ISO_ADOC)  > docker-adoc-iso-pdf.log 2>&1"
+	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor     --trace --warnings --verbose --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-iso.html  $(MAIN_ISO_ADOC)  > docker-adoc-iso-html.log 2>&1"
+	docker run --name $(DOCKER_NAME) --rm --volume .:/documents asciidoctor/docker-asciidoctor sh -c "asciidoctor-pdf --trace --warnings --verbose --require ./publication-info/mn-override.rb --require asciidoctor-diagram --require asciidoctor-mathematical --out-file dockerad-iso.pdf   $(MAIN_ISO_ADOC)  > docker-adoc-iso-pdf.log 2>&1"
 
