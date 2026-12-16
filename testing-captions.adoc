@@ -41,7 +41,10 @@ An example block used to test captions.
 | 2 | a2 | b2
 |===
 
-.Caption of an unnumbered STEM block with multple equations
+This is <<eqn_TestUnnumbered>>:
+
+[[eqn_TestUnnumbered]]
+.Caption of an unnumbered STEM block with multiple equations
 [stem%unnumbered]
 ++++
 x=(-b +- sqrt(b^2 - 4ac))/(2a) \
@@ -51,7 +54,9 @@ y=32 \
 z=y^3
 ++++
 
-// Numbered equations should NOT have <table> tags, even if that is what is used for layout purposes 
+Numbered equations should NOT have `<table>` tags, even if that is what is used for layout purposes. This is <<eqn_TestNumbered>>: 
+
+[[eqn_TestNumbered]]
 [stem]
 ++++
 f -= lambda x (a * x xx b)
