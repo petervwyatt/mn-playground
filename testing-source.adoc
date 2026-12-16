@@ -279,13 +279,16 @@ Some text between source code blocks.
 ====
 If binary data wrapped with 3 curly braces then it gets interpreted! If this has to be done to avoid Rouge syntax highlighting, then MUST ensure pass-through (otherwise keywords `endstream` and `endobj` end up on one line.
 
-[source,pdf]
+[source,pdf,keep-lines-together=true]
 ----
 1 0 obj
 << /Length 471
    /Filter [ /ASCII85Decode /FlateDecode ]
 >>
 stream
+----
+[source,text,keep-lines-together=true]
+----
 <~Garo>9iJn_(khA'p`K4^3`9Z,iMn(XE,p\Z!Y95([h*
 BiVFb4kpEkP;Nd,8%RdNAO.?Iq\I0Da2mKqZC@`/T$dP(
 Jgo@%O=B>Yu5@-A)[rPg%+Q_gVh2dAV;L8ibF8KqZs70+
@@ -297,6 +300,9 @@ u@$ag8!Z=UUC=;k^:;R8kZL)^9:&-GSu1k1ogSU=-Y\l?
 q*6^>)Er^GbKcNdbPZapmk7Jt=A3<%,'H[eO=C0ImV`GR
 8D.E<tU`1Z1fFFe?u)Bi>8lCLk9O.+nT]t,<X)t.XRo`
 ~>
+----
+[source,pdf,keep-lines-together=true]
+----
 endstream
 endobj
 ----
