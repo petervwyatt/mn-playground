@@ -24,7 +24,7 @@
 :committee: PDF TWG
 :committee-type: technical
 :docstage: draft
-:coverpage-image: ./images/test-cover.png
+:coverpage-image: ./images/test-cover.png["Cover image alt text"]
 :sponsor: Adobe
 :sponsor_logo: images/adobe_logo.png
 :sponsor_2: Apryse
