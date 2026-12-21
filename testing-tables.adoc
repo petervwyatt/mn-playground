@@ -289,28 +289,28 @@ Is this citing <<table_with_footnotes>> <<fn_id1,footnote "fn_id1">> or <<ext_fn
 |===
 h|   | A  | B  | C 
 | 1
-| a1 footnote:[This is a simple text footnote without any ID]
-| b1 footnote:fn_id1[This is a footnote labelled ID "fn_id1" used by cells b1 and c1.]
-| c1 footnote:fn_id1[]
+| Cell a1 footnote:[This is a simple text footnote without any ID.]
+| Cell b1 footnote:fn_id1[This is a footnote labelled ID "fn_id1" used by cells b1 and c1.]
+| Cell c1 footnote:fn_id1[]
 
 | 2
-| a2
-| b2 This is an external footnote ID "ext_fn_id1" via `footnoteblock:`. footnoteblock:[ext_fn_id1] 
-| c2 This a more complex external footnote "ext_fn_id2" via `footnoteblock:`. footnoteblock:[ext_fn_id2]
+| Cell a2
+| Cell b2. This is an external footnote ID "ext_fn_id1" via `footnoteblock:` footnoteblock:[ext_fn_id1].
+| Cell c2. This a more complex external footnote "ext_fn_id2" via `footnoteblock:` footnoteblock:[ext_fn_id2].
 
 | 3
-| a3 This is a citation to the 1st `footnoteblock:` via "ext_fn_id1". footnoteblock:[ext_fn_id1]
-| b3 This is a citation to the 1st `footnoteblock:` via "ext_fn_id2". footnoteblock:[ext_fn_id2]
-| c3
+| Cell a3. This is a citation to the 1st `footnoteblock:` via "ext_fn_id1" footnoteblock:[ext_fn_id1].
+| Cell b3. This is a citation to the 1st `footnoteblock:` via "ext_fn_id2" footnoteblock:[ext_fn_id2].
+| Cell c3
 
 |===
 
 [[ext_fn_id1]]
 [NOTE]
 --
-This is table footnote located after the table using 2 dashes.
+This is table footnote called "ext_fn_id1" located after the table using 2 dashes.
 
-This should be a second paragraph. The following is a list.
+This should be a second paragraph followed by a list:
 
 * List A
 .. List 1
@@ -321,9 +321,9 @@ This should be a second paragraph. The following is a list.
 [[ext_fn_id2]]
 [NOTE]
 --
-This is table footnote located after the table using 2 dashes with example and source code blocks internally.
+This is table footnote called "ext_fn_id2" and located after the table using 2 dashes with example and source code blocks internally:
 
-If the following lines are uncommented, then mn2pdf crashes! 
+.Example caption
 [example]
 ====
 This is the example.
