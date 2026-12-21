@@ -16,7 +16,7 @@ Here are source code blocks with an inline image and `subs="verbatim,macros"`.
 This is the first line of text in an example block, which includes the source code block below.
 
 .Title for source XML block inside example with `subs="verbatim,macros"`
-[source,xml,subs="verbatim,macros"]
+[source,xml,keep-lines-together=true,subs="verbatim,macros"]
 ----
 <P>
     <image data="using inline `image:`">
@@ -28,7 +28,7 @@ This is the first line of text in an example block, which includes the source co
 The above test was resolved by https://github.com/metanorma/metanorma-pdfa/issues/42#issuecomment-4753219328[this Github issue]. This is also some lines of text between source code blocks.
 
 .Another title for source HTML block inside example but no `subs` attribute
-[source,html]
+[source,html,keep-lines-together=true]
 ----
 <h1>Some heading</h1>
 <div>
@@ -43,18 +43,18 @@ Last line of example block
 
 A paragraph of random text copied from Wikipedia. Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 used to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems. Based on the PostScript language, a PDF file encapsulates a complete description of a fixed-layout document, including the text, fonts, vector graphics, raster images and other information needed to display it.
 
-.Long title for XML source block with inline image **NOT** in example block with space after `}}}` outside example
-[source,xml,subs="verbatim,macros"]
+.Long title for XML source block with inline image **NOT** in example block with NO space after `}}}` outside of example block. Long caption.
+[source,xml,keep-lines-together=true,subs="verbatim,macros"]
 ----
 <P>
     <image data="using inline `image:`">
-        Text before. {{{image:Letter_T.png[Some alt text]}}} ext after. SPACE after "}}}".
+        Text before. {{{image:Letter_T.png[Some alt text]}}}ext after. No SPACE after "}}}".
     </image>
 </P>
 ----
 
 .Long title for HTML source block outside example but no `subs` attribute
-[source,html]
+[source,html,keep-lines-together=true]
 ----
 <h1>Some heading</h1>
 <div>
@@ -72,7 +72,7 @@ This source block uses AsciiDoc conditionals to alter the block identifier. Usin
 // ifndef::is-pdfa[[source%linenums,pdf]]
 
 .Title for PDF source **NOT** inside example
-[source,pdf]
+[source,pdf,keep-lines-together=true]
 --
 99 0 obj
 <<
@@ -104,8 +104,8 @@ Use of multiple adjacent PDF source code blocks with `keep-lines-together=true` 
 .Title of PDF source block - first of several with `keep-lines-together=true`
 [source,pdf,keep-lines-together=true]
 ----
-%PDF-1.7
 % Copyright 2021, PDF Association.
+
 1 0 obj
 << /Type      /Catalog
    /Outlines  2 0 R
@@ -235,7 +235,7 @@ startxref
 
 Some text before a source code block.
 
-[source%linenums,pdf,title="Title for PDF source with line numbers"]
+[source%linenums,pdf,keep-lines-together=true,title="Title for PDF source with line numbers"]
 ----
 99 0 obj
 <<
@@ -264,7 +264,7 @@ endobj
 
 Some text between source code blocks.
 
-[source%linenums,html,title=Long title for HTML line numbered source block]
+[source%linenums,html,keep-lines-together=true,title=Long title for HTML line numbered source block]
 ----
 <h1>Some heading</h1>
 <div>

@@ -308,7 +308,7 @@ h|   | A  | B  | C
 [[ext_fn_id1]]
 [NOTE]
 --
-This is table footnote located after the table using 2 x `-`.
+This is table footnote located after the table using 2 dashes.
 
 This should be a second paragraph. The following is a list.
 
@@ -321,19 +321,19 @@ This should be a second paragraph. The following is a list.
 [[ext_fn_id2]]
 [NOTE]
 --
-This is table footnote located after the table using 2 x `-` with**__OUT__** example and source code blocks internally. Include blocks causes MN to crash!
+This is table footnote located after the table using 2 dashes with example and source code blocks internally.
 
-// If the following lines are uncommented, then mn2pdf crashes! 
-// [example]
-// ====
-// This is the example.
+If the following lines are uncommented, then mn2pdf crashes! 
+[example]
+====
+This is the example.
 
-// [source,html]
-// ----
-// <h1>Heading</h1>
-// <p><i>Hello</i> <b>world</b></p>
-// ----
-// ====
+[source,html]
+----
+<h1>Heading</h1>
+<p><i>Hello</i> <b>world</b></p>
+----
+====
 --
 
 [NOTE]

@@ -57,10 +57,11 @@
 :sectnumlevels: 6
 :toclevels: 6
 :docinfo: shared
-:number-presentation-profile-hex-bytes: base=16, base_postfix='h', group_digits=2, padding_digits=2, hex_capital=true, significant=2
-:number-presentation-profile-octal:     base=8,  base_prefix='\',  group_digits=3, padding_digits=3
-:number-presentation-profile-binary:    base=2,  base_postfix='b', group_digits=4, padding_group_digits=4, group=' '
-:number-presentation-profile-unicode:   base=16, base_prefix='U+', group_digits=4, padding_digits=4, hex_capital=true, significant=4 
+:number-presentation-profile-hex-bytes: base=16, base_postfix='h', group_digits=2, group='h ', padding_digits=2, padding_group_digits=2, hex_capital=true, significant=2
+:number-presentation-profile-hex-0x:    base=16, base_prefix='0x', group_digits=2, group=' 0x', padding_group_digits=2, hex_capital=true, significant=2
+:number-presentation-profile-octal:     base=8,  base_prefix='\',  group_digits=3, group='\', padding_group_digits=3, significant=3
+:number-presentation-profile-binary:    base=2,  base_postfix='b', group_digits=4, group=' ', padding_group_digits=4, significant=4
+:number-presentation-profile-unicode:   base=16, base_prefix='U+', group_digits=4, padding_group_digits=4, hex_capital=true, significant=4 
 
 ifeval::[{mn-document-class} == "pdfa"]
 :is-pdfa:

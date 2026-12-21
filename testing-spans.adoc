@@ -8,7 +8,7 @@ The H1 heading above should have backtick (code), italic, and bold formatting ap
 [[Smart_quoting]]
 === Smart quoting
 
-This is "double quoted" and 'single quoted' with smart quotes. 
+This is "double quoted" and 'single quoted' with smart quotes.  This is how PDF operators should be formatted span:pdf-operator[rg].
 
 * This double quote is hopefully span:pdf-operator[pass-format:straightquotes["]] not smart quoted. Neither is this single quote span:pdf-operator[pass-format:straightquotes[']] by using `pass` within semantic span markup.
 
@@ -71,7 +71,7 @@ This is a citation to a preface heading - see <<preface_notation>>.
 
 Testing of when "x" is auto-converted to stem:[xx] when a digit is immediately either side - what markup is needed to stop this auto-conversion?:
 
-* 0x0 - no spaces around "x"
+* 0x0 - no spaces around "x" - **HAS MULTIPLY SIGN!!!**
 * 0 x 0 - space either side of "x"
 * 0x 0 - space after "x"
 * 0 x0 - space before "x"

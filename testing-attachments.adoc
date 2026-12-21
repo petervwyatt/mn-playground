@@ -28,7 +28,26 @@ This is a <<Attachment1,reference to Attachment 1 with an AFRelationship with an
 
 Here is the first mention of the <<SomeSpec, custom bibliographic entry>>. And here is the mention of the core PDF ISO standard <<ISO32Ka>> or <<ISO32Kb>>.
 
-[bibliography]
+[bibliography,normative=true]
+== Normative references
+
+// Testing for https://github.com/relaton/relaton-iso/issues/181
+ * [[[ISO32000_2_AMD1,ISO 32000-2:2020/DAmd 1]]]
+
+// Require the use of "\]" in the following span:note.display so that the URL markup does not end the note prematurely.
+* [[[IEC_61966_2_1,amend(IEC 61966-2-1)]]]
+span:uri.src[https://pdfa.org/]
+span:note.display[Some note related to IEC 61966-2-1 with a bare URL https://pdfa.org/ and URL with replacement https://pdfa.org/[PDFa website\]. Relaton span:uri.src is also amended (based on relaton XML).]
+
+* [[[porter,doi:10.1145/964965.808606]]]
+
+* [[[IEC_61966_2_1_AMD1,IEC 61966-2-1:1999/AMD1:2003]]]
+
+// Testing for https://github.com/metanorma/metanorma-pdfa/issues/95
+* [[[ETSI_319_142_1,amend(ETSI EN 319 142-1 V1.2.1)]]]
+span:note.display,warning[A note with a reference to another reference <<ISO32000_2_AMD1>>.]
+
+[bibliography,normative=false]
 == Bibliography
 
 // If explicit `normative=true`, then this section and all references are moved to clause 1 (up front, immediately after all prefatory clauses and before T&Ds) and each entry and all notes are tagged as `<P>`.
@@ -40,23 +59,12 @@ The PDF Association provides https://pdfa.org/sponsored-standards/[sponsored edi
 // (default)
 --
 
-// Testing for https://github.com/relaton/relaton-iso/issues/181
- * [[[ISO32000_2_AMD1,ISO 32000-2:2020/DAmd 1]]]
+// Non-amended ISBN
+* [[[aho,ISBN 0201000237]]]
 
+// Non-amended DOI
+* [[[green,doi:10.1002/9780470688106]]]
 
-* [[[IEC_61966_2_1,amend(IEC 61966-2-1)]]]
-span:note.display[Some note related to IEC 61966-2-1 with a bare URL https://pdfa.org/ and URL with replacement https://pdfa.org/[PDFa website].]
-
-
-// FATAL CRASH: why does the following line cause a Ruby crash??
-* [[[porter,doi:10.1145/964965.808606]]]
-
-
-* [[[IEC_61966_2_1_AMD1,IEC 61966-2-1:1999/AMD1:2003]]]
-
-// Testing for https://github.com/metanorma/metanorma-pdfa/issues/95
-* [[[ETSI_319_142_1,amend(ETSI EN 319 142-1 V1.2.1)]]]
-span:note.display,warning[A note with a reference to another reference <<ISO32000_2_AMD1>>.]
 
 // Testing of notes related to bibliographic entries. See https://www.metanorma.org/author/topics/sections/bibliography/
 // Notes need to be "span:note.display[...]" to render!!!
@@ -85,12 +93,18 @@ span:note.display[This is the third note span associated with a Relaton ISO bibl
 span:note.display,editorial[This is a fourth note span associated with a Relaton ISO bibliographic reference, but using "display,editorial". It is also nice and long so that word wrapping and indentation can still be easily viewed in the various output formats. Blah blah blah again.]
 
 // https://github.com/metanorma/metanorma-pdfa/issues/108 - confirmed PDF rendering is OK so just noise
-// [relaton-iso] INFO: (ISO 32000-2:2020/DAM 1) Found: `ISO 32000-2:2020/DAM 1`
-// [relaton-iso] INFO: (ISO 32000-2:2020/DAM 1) Found: `ISO 32000-2:2020/DAM 1`
-// [relaton-iso] WARN: Failed to parse Pubid: urn:iso:std:iso:32000:-2:DIS:amd:1:v1
 * [[[ISO32000-2-AMD1, ISO 32000-2:2020/DAM 1]]]
 
+// Testing new Relaton Adobe: https://github.com/metanorma/metanorma-pdfa/issues/126
+* [[[atn5620,Adobe Technical Note #5620]]]
 
+* [[[pdf12,(Adobe PDF 1.2)Adobe Publication pdf-reference-1.2]]]
+
+* [[[pdf13,(Adobe PDF 1.3)amend(Adobe Publication pdf-reference-1.3)]]]
+span:note.display[This is a display note associated with Relaton Adobe PDF 1.3 Reference.]
+
+
+// Attachment (embedded files) testing
 * [[[Attachment1,attachment:(metanorma-pdfa.yml)]]], span:classification.pdf-AFRelationship[Data], Double-quoted "text" with **bold** and apostrophe's.
 
 * [[[Attachment2,attachment:(metanorma-iso.yml)]]], span:classification.pdf-AFRelationship[Supplement], Unicode that don't match PDFDocEncoding. Dagger &#x2020; and Double-dagger &#x2021;.
