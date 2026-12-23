@@ -21,8 +21,8 @@ An ordered list sentence ending with a colon for ISO house style:
 
 . [[Point2]]the *Figure* structure element is a child or descendant of a semantically appropriate block-level structure element (BLSE) footnote:[or an inline-level structure element (ILSE)], and;
 
-// A comment before an ordered list item
-. [[Point3]]an *ActualText* property is present that reflects the textual content of the graphics objects within the *Figure* structure element, and;
+// A comment before an ordered list item should NOT separate into 2 different ordered lists
+. [[Point3]]this is Point3 is an ordered list item after a comment in the ADOC source;
 
 . [[Point4]]a *Placement* attribute with a value of _Inline_ is present on the *Figure* structure element.
 
@@ -64,7 +64,7 @@ Another unordered list followed immediately by a separate note with `keep-separa
 
 * Item 3.
 // Comment
-* Item 4.
+* Item 4. Preceded by a comment line.
 
 [NOTE,keep-separate=true]
 This is a separate note block that is NOT associated with Item 4. It has `keep-separate=true` so should be outdented from the list item.
@@ -108,6 +108,7 @@ A multi-level mixed ordered and unordered lists with a note that is explicitly a
 [NOTE]
 This is a small block note that is semantically associated with Item 11.A (depth 2) by using a `+` and should be indented appropriately.
 
+=== Heading as ISO only allows one ordered list per sub-section
 
 A ordered top level list with an unordered sublist with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
 
@@ -129,7 +130,7 @@ Testing unbulleted lists including nested lists - required for correct Tagged PD
 
 [type="none"]
 * no bullet first line, indented.
-* no bullet second line, indented.
+* no bullet second line, indented:
 [type="no-bullet"]
   ** no bullet second depth, indented.
   ** no bullet second depth, indented.
