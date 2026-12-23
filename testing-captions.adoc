@@ -12,13 +12,13 @@ An example block used to test captions.
 .Caption of a figure with a footnote footnote:[Footnote from a caption]
 [figure]
 ====
-image::foxit_logo.png[alt=some A1 alt text] 
+image::foxit_logo.png[alt="some A1 alt text"] 
 ====
 
 
 // The following caption with an inline image fails ISO STS XML and the image also does not appear in the PDF bookmarks
 // See https://github.com/metanorma/metanorma-pdfa/issues/96
-.Caption of a table with an inline image image:Letter_T.png[alt=alt-text for caption inline image]
+.Caption of a table with an inline image image:Letter_T.png[alt="alt-text for caption inline image"]
 [cols="h,1,1,1",options="autowidth"]
 |===
 |   | A  | B  | C 
@@ -71,6 +71,6 @@ Alice -> Bob: Hello
 ....
 
 
-A URL with replacement text with a title attribute is here https://www.pdfa.org[the pdfa.org link,title=Source block title text]
+A URL with replacement text with a title attribute is here https://www.pdfa.org[the pdfa.org link,title="Source block title text"]
 
 

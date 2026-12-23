@@ -264,7 +264,7 @@ endobj
 
 Some text between source code blocks.
 
-[source%linenums,html,keep-lines-together=true,title=Long title for HTML line numbered source block]
+[source%linenums,html,keep-lines-together=true,title="Long title for HTML line numbered source block"]
 ----
 <h1>Some heading</h1>
 <div>

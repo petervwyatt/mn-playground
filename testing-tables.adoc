@@ -7,7 +7,7 @@ This tests table formatting and classes (`class="sortable cell-border stripe"`).
 
 [[table1]]
 .Title for table 1 **bold** __italic__ `mono`
-[class="sortable cell-border stripe",headerrows=2,cols="a,a,a,a",alt=Alt text for table accessibility,summary=Summary text for table accessibility]
+[class="sortable cell-border stripe",headerrows=2,cols="a,a,a,a",alt="Alt text for table accessibility",summary="Summary text for table accessibility"]
 |===
 .2+|Sample 3+^| Formatting
 | _Italic_ | *Bold* | `Monospaced`
@@ -45,7 +45,7 @@ WARNING: This is a warning inside a table cell. It also has a long sentence so i
 </div>
 ----
 
-| *Normal* | text | string | A URL https://pdfa.org/resource/extension-pqc-signatures[title=Alt text for pqc URL via title attribute] in a cell.
+| *Normal* | text | string | A URL https://pdfa.org/resource/extension-pqc-signatures[title="Alt text for pqc URL via title attribute"] in a cell.
 
 | *Normal* | text | string | A URL https://pdfa.org/resource/extension-pqc-signatures in a cell without any markup.
 
@@ -127,28 +127,28 @@ Citation to table below: <<table_layout_test>> tests a `class=layout`` table for
 .Row 1, Column A
 [figure]
 ====
-image::test-cover.png[alt=some A1 alt text,title=title A1] 
+image::test-cover.png[alt="some A1 alt text",title="title A1"] 
 ====
 
 |
 .Row 1, Coumn B
 [figure]
 ====
-image::PDFaLogo.png[width=text-width,alt=some A2 alt text for T,title=title B1]
+image::PDFaLogo.png[width=text-width,alt="some A2 alt text for T",title="title B1"]
 ====
 
 |
 .Row 2, Column A
 [figure%unnumbered]
 ====
-image::Letter_T.png[alt=some B1 alt text for T,title=title A2]
+image::Letter_T.png[alt="some B1 alt text for T",title="title A2"]
 ====
 
 |
 .Row 2, Column B
 [figure%unnumbered]
 ====
-image::test-cover.png[width=text-width,alt=some B2 alt text,title=title B2]
+image::test-cover.png[width=text-width,alt="some B2 alt text",title="title B2"]
 ====
 
 |===
