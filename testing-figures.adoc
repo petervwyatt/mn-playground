@@ -23,17 +23,17 @@ skinparam lengthAdjust none
 @endsalt
 ....
 
-The following is a figure but not in a block and without a caption:
+The following is a figure but not in a block and without a caption - it has both `alt` and `titleattr`:
 
-image::PDFaLogo.png[alt=some image alt text,titleattr=Image titleattr text]
+image::PDFaLogo.png[alt="some image alt text",titleattr="Image titleattr text"]
 
 
-The following is a bitmap (PNG) image in a figure block with an explicit width setting and a caption.
+The following is a bitmap (PNG) image in a figure block with an explicit width setting and a caption:
 
 .A PNG figure block
 [figure]
 ====
-image::PDFaLogo.png[width=250px,alt=some figure block alt text,titleattr=title figure titleattr block attribute]
+image::PDFaLogo.png[width=250px,alt="some figure block alt text",titleattr="title figure titleattr block attribute"]
 
 
 This is text in a figure block.
