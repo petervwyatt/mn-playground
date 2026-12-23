@@ -71,11 +71,11 @@ This is a citation to a preface heading - see <<preface_notation>>.
 
 Testing of when "x" is auto-converted to stem:[xx] when a digit is immediately either side - what markup is needed to stop this auto-conversion?:
 
-* 0x0 - no spaces around "x" - **HAS MULTIPLY SIGN!!!**
-* 0 x 0 - space either side of "x"
-* 0x 0 - space after "x"
-* 0 x0 - space before "x"
-* 0x\0 - use of `\0` after "x"
+* 0x0 - no spaces around "x" - **HAS MULTIPLY SIGN!!!**.
+* 0 x 0 - space either side of "x".
+* 0x 0 - space after "x".
+* 0 x0 - space before "x".
+* 0x\0 - use of `\0` after "x".
 
 == Link macro with line breaks
 

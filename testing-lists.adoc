@@ -4,12 +4,12 @@
 
 An unordered list sentence ending with a colon for ISO house style:
 
-* Bullet list depth 1. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
-** Bullet list depth 2. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
-*** Bullet list depth 3. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
-**** Bullet list depth 4. Never go here! This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
-***** Bullet list depth 5 - never go here!
-****** Bullet list depth 6 - never go here!
+* Bullet list depth 1. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+** Bullet list depth 2. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+*** Bullet list depth 3. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+**** Bullet list depth 4. Never go here! This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+***** Bullet list depth 5 - never go here! ISO prohibits anyway.
+****** Bullet list depth 6 - never go here! ISO prohibits anyway.
 
 Last paragraph so can check spacing from bottom of a list to a following paragraph.
 
@@ -19,9 +19,9 @@ An ordered list sentence ending with a colon for ISO house style:
 
 . [[Point1]]the graphics objects are tagged with a *Figure* structure element, and;
 
-. [[Point2]]the *Figure* structure element is a child or descendant of a semantically appropriate block-level structure element (BLSE) footnote:[or an inline-level structure element (ILSE)], and;
+. [[Point2]]the *Figure* structure element is a child or descendant of a semantically appropriate block-level structure element (BLSE) footnote:[Footnotes need to end with a full stop for ISO.], and;
 
-// A comment before an ordered list item should NOT separate into 2 different ordered lists
+// A comment before an ordered list item should NOT separate into 2 different ordered lists. Previous bullet ends with SEMI-COLON so may get false ISO warning about list ending!! 
 . [[Point3]]this is Point3 is an ordered list item after a comment in the ADOC source;
 
 . [[Point4]]a *Placement* attribute with a value of _Inline_ is present on the *Figure* structure element.
@@ -32,17 +32,17 @@ An ordered list sentence ending with a colon for ISO house style:
 
 A definition list sentence ending with a colon for ISO house style:
 
-A:: Definition list item for A. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+A:: Definition list item for A. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
 B:: Definition list item for B.
 C:: Definition list item for C.
 
 And finally a nested definition list sentence ending with a colon for ISO house style:
 
 A:: First part of outer definition list:
-  AA::: Definition list item for A-A. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+  AA::: Definition list item for A-A. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
   AB::: Definition list item for A-B.
   AC::: Definition list item for A-C.
-B:: Second part of outer definition list without a child definition list. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
+B:: Second part of outer definition list without a child definition list. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
 C:: Third part of outer definition list:
   CA::: Definition list item for C-A.
   CB::: Definition list item for C-B.
