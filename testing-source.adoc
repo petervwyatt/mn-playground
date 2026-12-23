@@ -43,7 +43,7 @@ Last line of example block
 
 A paragraph of random text copied from Wikipedia. Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 used to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems. Based on the PostScript language, a PDF file encapsulates a complete description of a fixed-layout document, including the text, fonts, vector graphics, raster images and other information needed to display it.
 
-.Long title for XML source block with inline image **NOT** in example block with NO space after `}}}` outside of example block. Long caption.
+.Long title for XML source block with inline image **NOT** in example block with NO space after `}}}` outside of example block. Long caption
 [source,xml,keep-lines-together=true,subs="verbatim,macros"]
 ----
 <P>
