@@ -38,14 +38,14 @@ C:: Definition list item for C.
 
 And finally a nested definition list sentence ending with a colon for ISO house style:
 
-A:: First part of outer definition list
+A:: First part of outer definition list:
   AA::: Definition list item for A-A. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
-  AB::: Definition list item for A-B
-  AC::: Definition list item for A-C
+  AB::: Definition list item for A-B.
+  AC::: Definition list item for A-C.
 B:: Second part of outer definition list without a child definition list. This is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output. his is extra words to cause more wrapping so margins and spacing can be visually checked in the Metanorma output.
-C:: Third part of outer definition list
+C:: Third part of outer definition list:
   CA::: Definition list item for C-A.
-  CB::: Definition list item for C-B
+  CB::: Definition list item for C-B.
 
 If the CA definition text is longer (e.g. has "Why is this indent different to above?"), then the gap between the *CA* and the text gets reduced! Last paragraph so can check spacing from bottom of a list to a following paragraph.
 
@@ -54,17 +54,17 @@ If the CA definition text is longer (e.g. has "Why is this indent different to a
 // Comment out to avoid PDF/UA-1 validation failures. DO NOT DO THE FOLLOWING! THSI IS BAD MARKUP (author's fault, not MN!)
 // An unordered list followed immediately by a separate note - this is *INCORRECT* markup:
 //
-// * Item 1
-// * Item 2
+// * Item 1.
+// * Item 2.
 //
 //
 // NOTE: This is a separate inline note that is NOT associated with any specific list item. The XML includes this outside the `<li>/</li>` but inside the `</ul>` tag! This will format badly in PDF because of this, which is a good way to ensure we NEVER AUTHOR CONTENT LIKE THIS!!!
 
 Another unordered list followed immediately by a separate note with `keep-separate=true` - this is the correct markup and should visually appear as such:
 
-* Item 3
+* Item 3.
 // Comment
-* Item 4
+* Item 4.
 
 [NOTE,keep-separate=true]
 This is a separate note block that is NOT associated with Item 4. It has `keep-separate=true` so should be outdented from the list item.
@@ -72,8 +72,8 @@ This is a separate note block that is NOT associated with Item 4. It has `keep-s
 
 Another unordered list with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
 
-* Item 5
-* Item 6 with a `+` continuation and block note
+* Item 5.
+* Item 6 with a `+` continuation and block note.
 +
 [NOTE]
 This is a small block note that is semantically associated with the last top-level list Item 6 by using a `+` and should be indented appropriately.
@@ -81,8 +81,8 @@ This is a small block note that is semantically associated with the last top-lev
 
 A multi-level unordered list with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
 
-* Item 7
-** Item 8.A with a `+` continuation and block note
+* Item 7.
+** Item 8.A with a `+` continuation and block note.
 +
 [NOTE]
 This is a small block note that is semantically associated with Item 8.A (depth 2) by using a `+` and should be indented appropriately.
@@ -90,8 +90,8 @@ This is a small block note that is semantically associated with Item 8.A (depth 
 
 A multi-level ordered list with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
 
-. Item 9
-.. Item 10.A with a `+` continuation and note in an open block
+. Item 9.
+.. Item 10.A with a `+` continuation and note in an open block.
 +
 --
 This is another sentence that is part of item 10.A within a 2-dash block, followed by an inline note.
@@ -101,9 +101,9 @@ NOTE: This is a small inline note that is also semantically associated with Item
 
 A multi-level mixed ordered and unordered lists with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
 
-* Item 10
-* Item 11
-.. Ordered item 11.A with a `+` continuation and a block note
+* Item 10.
+* Item 11.
+.. Ordered item 11.A with a `+` continuation and a block note.
 +
 [NOTE]
 This is a small block note that is semantically associated with Item 11.A (depth 2) by using a `+` and should be indented appropriately.
@@ -111,8 +111,8 @@ This is a small block note that is semantically associated with Item 11.A (depth
 
 A ordered top level list with an unordered sublist with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
 
-. Item 11
-. Item 12
+. Item 11.
+. Item 12.
 ** Unordered item 12.A with a `+` continuation followed by an open block.
 +
 --
@@ -142,19 +142,19 @@ The `display-directives` is NOT supposed to include any `class=` directives.
 
 [display=table,display-directives="colgroup='1,2,1'",class="layout"]
 .List turned into table
-. Ordered list 1
+. Ordered list 1.
 +
 --
 .Second header
-.. Ordered sublist 1
-*** Unordered A
-*** Unordered B
-*** Unordered C
-.. Ordered sublist 2
+.. Ordered sublist 1:
+*** Unordered A.
+*** Unordered B.
+*** Unordered C.
+.. Ordered sublist 2:
 --
-. Ordered list 2
-. Ordered list 3
-.. Ordered sublist of 3 - A
+. Ordered list 2.
+. Ordered list 3:
+.. Ordered sublist of 3 - A:
 ... Ordered sublist of 3 A - D
 ... Ordered sublist of 3 A - E
 
