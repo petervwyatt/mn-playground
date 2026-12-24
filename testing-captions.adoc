@@ -41,7 +41,8 @@ An example block used to test captions.
 | 2 | a2 | b2
 |===
 
-This is <<eqn_TestUnnumbered>>:
+// Leaving this line fails the MN build with "[error] STANDOC_76 ID _3a231551-63ca-a7d4-c66a-6aede669a3ee:610 Crossreference target eqn_TestUnnumbered points to an unnumbered formula block and will render as (??)"
+// This is <<eqn_TestUnnumbered>>:
 
 [[eqn_TestUnnumbered]]
 .Caption of an unnumbered STEM block with multiple equations
