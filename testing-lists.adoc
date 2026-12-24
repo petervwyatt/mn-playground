@@ -58,7 +58,7 @@ If the CA definition text is longer (e.g. has "Why is this indent different to a
 // * Item 2.
 //
 //
-// NOTE: This is a separate inline note that is NOT associated with any specific list item. The XML includes this outside the `<li>/</li>` but inside the `</ul>` tag! This will format badly in PDF because of this, which is a good way to ensure we NEVER AUTHOR CONTENT LIKE THIS!!!
+// NOTE: This is a separate inline note NOT associated with any specific list item. The XML includes this outside the `<li>/</li>` but inside the `</ul>` tag! This will format badly in PDF because of this, which is a good way to ensure we NEVER AUTHOR CONTENT LIKE THIS!!!
 
 Another unordered list followed immediately by a separate note with `keep-separate=true` - this is the correct markup and should visually appear as such:
 
@@ -67,7 +67,7 @@ Another unordered list followed immediately by a separate note with `keep-separa
 * Item 4. Preceded by a comment line.
 
 [NOTE,keep-separate=true]
-This is a separate note block that is NOT associated with Item 4. It has `keep-separate=true` so should be outdented from the list item.
+This is a separate note block NOT associated with Item 4. It has `keep-separate=true` so should be outdented from the list item.
 
 
 Another unordered list with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
@@ -76,7 +76,7 @@ Another unordered list with a note that is explicitly associated with the last l
 * Item 6 with a `+` continuation and block note.
 +
 [NOTE]
-This is a small block note that is semantically associated with the last top-level list Item 6 by using a `+` and should be indented appropriately.
+This is a small block note semantically associated with the last top-level list Item 6 by using a `+` and should be indented appropriately.
 
 
 A multi-level unordered list with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
@@ -85,7 +85,7 @@ A multi-level unordered list with a note that is explicitly associated with the 
 ** Item 8.A with a `+` continuation and block note.
 +
 [NOTE]
-This is a small block note that is semantically associated with Item 8.A (depth 2) by using a `+` and should be indented appropriately.
+This is a small block note semantically associated with Item 8.A (depth 2) by using a `+` and should be indented appropriately.
 
 
 A multi-level ordered list with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
@@ -96,7 +96,7 @@ A multi-level ordered list with a note that is explicitly associated with the la
 --
 This is another sentence that is part of item 10.A within a 2-dash block, followed by an inline note.
 
-NOTE: This is a small inline note that is also semantically associated with Item 10.A (depth 2) by using a `+` and should be indented appropriately.
+NOTE: This is a small inline note also semantically associated with Item 10.A (depth 2) by using a `+` and should be indented appropriately.
 --
 
 A multi-level mixed ordered and unordered lists with a note that is explicitly associated with the last list item - it should appear visually indented reflecting this semantic association:
@@ -106,7 +106,7 @@ A multi-level mixed ordered and unordered lists with a note that is explicitly a
 .. Ordered item 11.A with a `+` continuation and a block note.
 +
 [NOTE]
-This is a small block note that is semantically associated with Item 11.A (depth 2) by using a `+` and should be indented appropriately.
+This is a small block note semantically associated with Item 11.A (depth 2) by using a `+` and should be indented appropriately.
 
 === Heading as ISO only allows one ordered list per sub-section
 
@@ -129,12 +129,12 @@ NOTE: This is a small inline note that is semantically associated with Item 12.A
 Testing unbulleted lists including nested lists - required for correct Tagged PDF and semantic extraction:
 
 [type="none"]
-* no bullet first line, indented.
-* no bullet second line, indented:
+* No bullet first line, indented.
+* No bullet second line, indented:
 [type="no-bullet"]
-  ** no bullet second depth, indented.
-  ** no bullet second depth, indented.
-* no bullet third line, indented.
+  ** No bullet second depth, indented.
+  ** No bullet second depth, indented.
+* No bullet third line, indented.
 
 === Table lists
 
