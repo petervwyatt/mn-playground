@@ -20,8 +20,8 @@ An ordered list sentence ending with a colon for ISO house style:
 . [[Point1]]the graphics objects are tagged with a *Figure* structure element, and;
 
 . [[Point2]]the *Figure* structure element is a child or descendant of a semantically appropriate block-level structure element (BLSE) footnote:[Footnotes need to end with a full stop for ISO.], and;
-
-// A comment before an ordered list item should NOT separate into 2 different ordered lists. Previous bullet ends with SEMI-COLON so may get false ISO warning about list ending!! 
+//
+// A comment between list items separates into 2 different ordered lists if there is ALSO a blank line!!! If there is a blank line may also warn about SEMI-COLON so may get false ISO warning about incorrect last list item ending!!
 . [[Point3]]this is Point3 is an ordered list item after a comment in the ADOC source;
 
 . [[Point4]]a *Placement* attribute with a value of _Inline_ is present on the *Figure* structure element.
